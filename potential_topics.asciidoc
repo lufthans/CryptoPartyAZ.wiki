@@ -1,0 +1,49 @@
+= CryptoParty potential topics
+
+:author: der.hans
+:toc: macro
+:license: Creative Commons Attribution-ShareAlike 4.0 International License
+// https://creativecommons.org/licenses/by-sa/4.0
+
+toc::[]
+
+== potential labs topics
+
+* smart phone: secure messaging ( signal )
+* GPG keysigning
+* cacert
+* computer: tor
+* computer: vpn
+* computer: secure web ( https, certificates, https everywhere )
+* computer: security audit
+* computer: tails
+* password manager ( KeePassX )
+* multi-factor authentication for online services
+* smart phone: tor
+* smart phone: vpn
+* personal certs: Let's Encrypt
+* NextCloud
+* wifi security
+* disk ecryption
+* WRT: installing an OS on your home router
+* LineageOS: installing an OS on smart phones
+
+
+== potential presentation topics
+
+* "What is public key cryptography?"
+* "What is HTTPS?"
+* "Security and Privacy Resources: EFF, journalist hotline, CactusCon"
+* "Privacy vs. Security: tradeoffs, but not zero sum"
+* "What is Encryption?" or "How Does Encryption Work?"
+* "Wifi Security"
+* "You are the Product"
+* "Reclaiming Your Data: data liberation"
+* "Data Verification: checksums"
+* "Communication Verification: OTR, secure signing"
+* "Steganography: Hiding Data in Pictures"
+* "Security for Journalists"
+* "Transborder Security"
+* "The Importance of Free Software and Code Review for Security"
+* "Vocabulary Breakdown: encryption, vpn, otp, 2fa, in transit, at rest, nfc, bluetooth, wifi, plausible deniability, steganography
+
