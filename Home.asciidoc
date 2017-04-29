@@ -1,4 +1,11 @@
-= 2017 Mai
+= 2017 May PLUG meeting
+
+:author: der.hans
+:toc: macro
+:license: Creative Commons Attribution-ShareAlike 4.0 International License
+// https://creativecommons.org/licenses/by-sa/4.0
+
+toc::[]
 
 == Topic: CryptoParty
 
@@ -8,7 +15,6 @@
 
 == Announcement
 
-----
 PLUG is hosting a CryptoParty. Show up on Thursday May 11th to get help securing your mobile and desktop electronics.
 
 A CryptoParty is a global, decentralized, grass-root movement to help people protect their privacy.
@@ -22,4 +28,3 @@ PLUG's east side meeting is the second Thursday of the month starting at 19:00. 
 The CryptoParty is Thursday, 2017May11 @ 19:00 and will be held at the Desert Breeze Substation, 251 North Desert Breeze Blvd, Chandler, AZ 85226.
 
 PLUG also now has a monthly security class the second Tuesday of every month. the security class is also at the Desert Breeze Substation. In May it will be two days before the CryptoParty on Tuesday the 9th.
-----
