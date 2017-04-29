@@ -7,11 +7,17 @@
 
 toc::[]
 
-== Topic: CryptoParty
+== Topic
 
-== When: Thursday, 2017May11 @ 19:00
+CryptoParty
 
-== Location: Desert Breeze Substation, 251 North Desert Breeze Blvd, Chandler, AZ 85226
+== When
+
+Thursday, 2017May11 @ 19:00
+
+== Location
+
+Desert Breeze Substation, 251 North Desert Breeze Blvd, Chandler, AZ 85226
 
 == Announcement
 
