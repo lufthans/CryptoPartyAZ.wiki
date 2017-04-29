@@ -1,0 +1,25 @@
+= 2017 Mai
+
+== Topic: CryptoParty
+
+== When: Thursday, 2017May11 @ 19:00
+
+== Location: Desert Breeze Substation, 251 North Desert Breeze Blvd, Chandler, AZ 85226
+
+== Announcement
+
+----
+PLUG is hosting a CryptoParty. Show up on Thursday May 11th to get help securing your mobile and desktop electronics.
+
+A CryptoParty is a global, decentralized, grass-root movement to help people protect their privacy.
+
+The Phoenix Linux Users Group (PLUG) will have labs to help you setup things like secure messaging with Signal, VPN, TOR, a password manager and multi-factor authentication.
+
+Shortly a survey will be posted where you can request certain labs in order to help PLUG determine which labs have the most interest.
+
+PLUG's east side meeting is the second Thursday of the month starting at 19:00. Doors open at 18:30 for some pre-meeting socializing.
+
+The CryptoParty is Thursday, 2017May11 @ 19:00 and will be held at the Desert Breeze Substation, 251 North Desert Breeze Blvd, Chandler, AZ 85226.
+
+PLUG also now has a monthly security class the second Tuesday of every month. the security class is also at the Desert Breeze Substation. In May it will be two days before the CryptoParty on Tuesday the 9th.
+----
