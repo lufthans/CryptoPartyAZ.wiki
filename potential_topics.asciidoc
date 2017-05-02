@@ -9,15 +9,15 @@ toc::[]
 
 == potential labs topics
 
-* smart phone: secure messaging ( signal )
-* GPG keysigning
-* cacert
+* smart phone: secure messaging ( signal ) - we have a lab leader
+* GPG keysigning - we have a lab leader
+* cacert - we have a lab leader
 * computer: tor
 * computer: vpn
 * computer: secure web ( https, certificates, https everywhere )
 * computer: security audit
 * computer: tails
-* password manager ( KeePassX )
+* password manager ( KeePassX ) - we have a lab leader
 * multi-factor authentication for online services
 * smart phone: tor
 * smart phone: vpn
@@ -31,9 +31,9 @@ toc::[]
 
 == potential presentation topics
 
-* "What is public key cryptography?"
-* "What is HTTPS?"
-* "Security and Privacy Resources: EFF, journalist hotline, CactusCon"
+* "What is public key cryptography?" - we have a speaker
+* "What is HTTPS?" - we have a speaker
+* "Security and Privacy Resources: EFF, journalist hotline, CactusCon" - we have a speaker
 * "Privacy vs. Security: tradeoffs, but not zero sum"
 * "What is Encryption?" or "How Does Encryption Work?"
 * "Wifi Security"
@@ -46,5 +46,4 @@ toc::[]
 * "Transborder Security"
 * "The Importance of Free Software and Code Review for Security"
 * "Vocabulary Breakdown: encryption, vpn, otp, 2fa, in transit, at rest, nfc, bluetooth, wifi, plausible deniability, steganography
-* "Intro to GNU/Linux file structure"
-
+* "Intro to GNU/Linux file structure" - we have a speaker
