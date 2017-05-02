@@ -46,4 +46,5 @@ toc::[]
 * "Transborder Security"
 * "The Importance of Free Software and Code Review for Security"
 * "Vocabulary Breakdown: encryption, vpn, otp, 2fa, in transit, at rest, nfc, bluetooth, wifi, plausible deniability, steganography
+* "Intro to GNU/Linux file structure"
 
