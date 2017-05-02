@@ -27,7 +27,15 @@ A CryptoParty is a global, decentralized, grass-root movement to help people pro
 
 The Phoenix Linux Users Group (PLUG) will have labs to help you setup things like secure messaging with Signal, VPN, TOR, a password manager and multi-factor authentication.
 
-Shortly a survey will be posted where you can request certain labs in order to help PLUG determine which labs have the most interest.
+A CryptoParty relies on two resources. 1) people with the knowledge and desire to lead a lab; 2) people who want to take the lab and improve their security.
+
+We have a list of potential topics thus far, so we the first covered. We have a survey up, so people can indicate that they are interested in a particular topic.
+
+[--- insert survey URL ---]
+
+The survey will be disabled the night before the meeting, so please take it now if you will attend the meeting and want to have a particular lab.
+
+If you would like to offer a new topic or lead a lab on one of the listed topics please contact us via the PLUG-discuss mailing list, PLUG IRC channel or one of our social media accounts ( Google+ and Meetup ).
 
 PLUG's east side meeting is the second Thursday of the month starting at 19:00. Doors open at 18:30 for some pre-meeting socializing.
 
@@ -38,3 +46,13 @@ The CryptoParty is Thursday, 2017May11 @ 19:00 and will be held at the Desert Br
 PLUG also now has a monthly security class the second Tuesday of every month. the security class is also at the Desert Breeze Substation. In May it will be two days before the CryptoParty on Tuesday the 9th.
 
 https://phxlinux.org/index.php/meetings/20-plug-security.html
+
+Contact PLUG:
+
+Email: https://phxlinux.org/index.php/email-lists.html
+
+IRC: https://phxlinux.org/index.php/chat.html
+
+Google+: https://plus.google.com/+PhxlinuxOrg
+
+Meetup: http://www.meetup.com/Phoenix-Linux-Users-Group/
