@@ -31,7 +31,7 @@ A CryptoParty relies on two resources. 1) people with the knowledge and desire t
 
 We have a list of potential topics thus far, so we the first covered. We have a survey up, so people can indicate that they are interested in a particular topic.
 
-[--- insert survey URL ---]
+https://phxlinux.org/crypto-party-survey
 
 The survey will be disabled the night before the meeting, so please take it now if you will attend the meeting and want to have a particular lab.
 
